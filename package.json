@@ -1,0 +1,7 @@
+{
+  "name": "detective-terminal-community",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test"},
+  "devDependencies": {"fake-indexeddb":"6.2.4","linkedom":"0.18.12"}
+}

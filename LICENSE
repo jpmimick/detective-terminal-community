@@ -1,0 +1,16 @@
+Detective Terminal: Community Preview
+Required Notice: Copyright (c) 2026 jpmimick (Detective Terminal).
+
+Software in this repository, including the game engine, interface, and tests, is
+licensed under the PolyForm Noncommercial License 1.0.0.
+Official license terms: https://polyformproject.org/licenses/noncommercial/1.0.0
+License identifier: PolyForm-Noncommercial-1.0.0
+
+The Quarry Road File case content in app/downloadable-cases/qr-001.dtcase.json
+is licensed separately under Creative Commons Attribution-NonCommercial 4.0
+International (CC BY-NC 4.0). See CASE-CREDITS.md.
+
+The public licenses do not grant permission to sell or commercially exploit
+the project. Commercial use not authorized by those terms requires a separate
+written license. No license is granted here for separately held Detective
+Terminal material or to imply endorsement by the creator.

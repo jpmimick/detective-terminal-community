@@ -1,0 +1,639 @@
+{
+  "format": "detective-terminal-case",
+  "formatVersion": 2,
+  "pack": {
+    "id": "qr-001",
+    "title": "The Quarry Road File",
+    "type": "cold-case",
+    "estimatedMinutes": 20,
+    "briefing": "In May 2018, the body of warehouse clerk Mara Ellis was discovered beside Quarry Road. The original investigation stalled after conflicting accounts placed several people near the victim. Review the surviving case file and determine who killed Mara, how, where, and why. The recovery site may not be the crime scene.",
+    "objectives": "Establish who killed Mara Ellis, how and where the injury occurred, and why. Distinguish the recovery site from the assault scene, and reconcile claims with records before citing evidence.",
+    "people": [
+      {
+        "id": "mara",
+        "portraitCaption": "Reconstructed portrait illustration · training-case reference",
+        "name": "Mara Ellis",
+        "role": "Victim",
+        "detail": "Age 36 • warehouse inventory clerk",
+        "connection": "Discovered an unexplained stock discrepancy before her death.",
+        "alibi": "Not applicable"
+      },
+      {
+        "id": "owen",
+        "portraitCaption": "Reconstructed portrait illustration · training-case reference",
+        "name": "Owen Vale",
+        "role": "Person of interest",
+        "detail": "Age 41 • warehouse night supervisor",
+        "connection": "Held after-hours access and supervised inventory reconciliations.",
+        "alibi": "Said he went home directly after closing."
+      },
+      {
+        "id": "miles",
+        "portraitCaption": "Reconstructed portrait illustration · training-case reference",
+        "name": "Miles Cortez",
+        "role": "Person of interest",
+        "detail": "Age 38 • former partner",
+        "connection": "Had recently argued with Mara and had handled a parcel in her car.",
+        "alibi": "Said he was at a restaurant until 10:30 p.m."
+      },
+      {
+        "id": "leah",
+        "portraitCaption": "Reconstructed portrait illustration · training-case reference",
+        "name": "Leah Chen",
+        "role": "Witness",
+        "detail": "Age 29 • security contractor",
+        "connection": "Saw a delivery vehicle near the loading entrance.",
+        "alibi": "Was on her scheduled patrol."
+      }
+    ],
+    "locations": [
+      {
+        "id": "culvert",
+        "name": "Quarry Road Culvert",
+        "kind": "Body recovery site",
+        "description": "Gravel pullout by a creek; disturbed tire marks, little evidence of a struggle."
+      },
+      {
+        "id": "bay",
+        "name": "Westline Service Bay",
+        "kind": "Possible original crime scene",
+        "description": "Warehouse service entrance and equipment storage; badge-controlled after hours."
+      },
+      {
+        "id": "market",
+        "name": "Hillcrest Restaurant",
+        "kind": "Alibi location",
+        "description": "Restaurant where Miles reports remaining late that evening."
+      }
+    ],
+    "records": [
+      {
+        "id": "R-001",
+        "title": "Cold Case Intake Summary",
+        "type": "report",
+        "access": "starting",
+        "date": "2018-05-14",
+        "source": "Case Review Unit",
+        "personIds": [
+          "mara",
+          "owen",
+          "miles",
+          "leah"
+        ],
+        "locationIds": [
+          "culvert"
+        ],
+        "tags": [
+          "initial",
+          "discovery",
+          "overview"
+        ],
+        "references": [
+          "R-003",
+          "R-004"
+        ],
+        "body": "Mara Ellis, 36, was found at Quarry Road on the morning of May 13. Her employer reported her absent from the night shift. No arrest resulted from the first investigation. Records distinguish the place of recovery from the unknown place of injury."
+      },
+      {
+        "id": "R-002",
+        "title": "Autopsy Findings",
+        "type": "forensic",
+        "access": "starting",
+        "date": "2018-05-15",
+        "source": "County Medical Examiner",
+        "personIds": [
+          "mara"
+        ],
+        "locationIds": [
+          "culvert"
+        ],
+        "tags": [
+          "cause of death",
+          "blunt impact",
+          "time estimate"
+        ],
+        "references": [
+          "R-010"
+        ],
+        "body": "Cause of death: blunt-force injury to the head. The estimated interval of death is consistent with late evening May 12, but is not precise to a minute. Fine blue insulation fragments recovered from clothing were submitted for later comparison. No evidence in this report alone establishes the assailant or precise site of injury."
+      },
+      {
+        "id": "R-003",
+        "title": "Quarry Road Scene Notes",
+        "type": "report",
+        "access": "starting",
+        "date": "2018-05-13",
+        "source": "Scene Technician J. Rivera",
+        "personIds": [
+          "mara"
+        ],
+        "locationIds": [
+          "culvert"
+        ],
+        "tags": [
+          "recovery site",
+          "tire tracks",
+          "lack of blood"
+        ],
+        "references": [
+          "R-007"
+        ],
+        "body": "Disturbed gravel and fresh tire impressions were photographed at the pullout. Little blood and no clear signs of a prolonged struggle were documented near the body. Investigators could not establish that the fatal injury occurred here."
+      },
+      {
+        "id": "R-004",
+        "title": "Leah Chen — First Interview",
+        "type": "interview",
+        "access": "starting",
+        "date": "2018-05-13",
+        "source": "Detective A. Jones",
+        "personIds": [
+          "leah",
+          "owen"
+        ],
+        "locationIds": [
+          "bay"
+        ],
+        "tags": [
+          "witness",
+          "delivery van",
+          "security"
+        ],
+        "references": [
+          "R-008"
+        ],
+        "body": "JONES: What did you see outside the service entrance that night?\nLEAH CHEN: A delivery vehicle. It was light-colored, I thought. It was a little after 10 p.m.\n\nJONES: Could you identify the driver?\nLEAH CHEN: I thought the driver had a dark cap on. I couldn't make out the face well enough to say who it was.\n\nSubsequent statement: Chen was less certain of the vehicle's color and the time."
+      },
+      {
+        "id": "R-005",
+        "title": "Miles Cortez — Interview Notes",
+        "type": "interview",
+        "access": "starting",
+        "date": "2018-05-14",
+        "source": "Detective A. Jones",
+        "personIds": [
+          "miles",
+          "mara"
+        ],
+        "locationIds": [
+          "market"
+        ],
+        "tags": [
+          "suspect",
+          "alibi",
+          "fingerprint"
+        ],
+        "references": [
+          "R-011"
+        ],
+        "body": "JONES: Had you and Mara argued recently?\nMILES CORTEZ: Yes. Earlier in the week.\n\nJONES: Where were you that evening?\nCORTEZ: At Hillcrest Restaurant. I was there until about 10:30 p.m. that evening.\n\nJONES: Did you handle a parcel that went into Mara's car?\nCORTEZ: Yes. It was sealed. I carried it out to her car two days before she died.\n\nInvestigator's note: Staff records do not establish that Cortez left the restaurant at the precise time he gave."
+      },
+      {
+        "id": "R-006",
+        "title": "Warehouse Employee Follow-Up",
+        "type": "interview",
+        "access": "starting",
+        "date": "2018-05-17",
+        "source": "Detective M. Price",
+        "personIds": [
+          "mara",
+          "owen"
+        ],
+        "locationIds": [
+          "bay"
+        ],
+        "tags": [
+          "inventory",
+          "badge access",
+          "discrepancy"
+        ],
+        "references": [
+          "R-009"
+        ],
+        "body": "PRICE: What had Mara been asking about at work?\nEMPLOYEE: The returned equipment. She'd been asking about discrepancies in the inventory.\n\nPRICE: Who was responsible for the overnight adjustments?\nEMPLOYEE: Owen Vale. He had an authorized supervisor badge.\n\nPRICE: What do you know about when Vale left that night?\nEMPLOYEE: He said he'd left by 21:50 that night. I can't verify that myself. You might want to check the after-hours door-entry export.\n\nInvestigator's note: The export was not attached to this interview."
+      },
+      {
+        "id": "R-007",
+        "title": "Recovery-Site Vehicle Photographs",
+        "type": "photo",
+        "access": "discoverable",
+        "indexTerms": [
+          "tire marks",
+          "quarry vehicle",
+          "scene photos"
+        ],
+        "date": "2018-05-13",
+        "source": "Scene Photography Unit",
+        "personIds": [],
+        "locationIds": [
+          "culvert"
+        ],
+        "tags": [
+          "vehicle",
+          "recovery"
+        ],
+        "references": [
+          "R-012"
+        ],
+        "body": "Photographs show two parallel tire tracks at the gravel shoulder. No reliable make/model identification was made from these images alone. A transit vehicle comparison was requested but originally filed separately."
+      },
+      {
+        "id": "R-008",
+        "title": "Service Entrance Camera Still",
+        "type": "photo",
+        "access": "discoverable",
+        "indexTerms": [
+          "service entrance camera",
+          "loading camera",
+          "warehouse still"
+        ],
+        "date": "2018-05-12",
+        "source": "Westline Security Archive",
+        "personIds": [
+          "owen",
+          "leah"
+        ],
+        "locationIds": [
+          "bay"
+        ],
+        "tags": [
+          "camera",
+          "supervisor",
+          "vehicle"
+        ],
+        "references": [
+          "R-009"
+        ],
+        "body": "Timestamp 22:17. A stock delivery van waits near the service entrance while an individual wearing a supervisor jacket approaches. Facial detail is insufficient for identification. The access log may establish who opened the door."
+      },
+      {
+        "id": "R-009",
+        "title": "After-Hours Badge Access Export",
+        "type": "digital",
+        "access": "discoverable",
+        "indexTerms": [
+          "badge log",
+          "door access",
+          "westline access"
+        ],
+        "date": "2018-05-12",
+        "source": "Westline Security System",
+        "personIds": [
+          "owen"
+        ],
+        "locationIds": [
+          "bay"
+        ],
+        "tags": [
+          "access",
+          "timestamp",
+          "alibi"
+        ],
+        "references": [
+          "R-012",
+          "R-013"
+        ],
+        "body": "At 22:14, supervisor badge OV-17 opened the service bay. Owen Vale was the assigned badgeholder; investigators noted badges could theoretically be loaned. Other access entries place the service door closed again at 22:36. This contradicts Owen’s claim to have departed well before 22:00."
+      },
+      {
+        "id": "R-010",
+        "title": "Trace Fiber Comparison",
+        "type": "forensic",
+        "access": "discoverable",
+        "indexTerms": [
+          "blue insulation",
+          "fiber comparison",
+          "lab supplement"
+        ],
+        "date": "2018-06-08",
+        "source": "Regional Forensic Laboratory",
+        "personIds": [
+          "mara"
+        ],
+        "locationIds": [
+          "bay"
+        ],
+        "tags": [
+          "fibers",
+          "scene association"
+        ],
+        "references": [
+          "R-013"
+        ],
+        "body": "Fibers removed from Mara’s coat are consistent in class characteristics with weathered blue insulation on equipment stored at the Westline service bay. Class-characteristic correspondence cannot uniquely identify the source. The report nevertheless suggests the bay warrants examination alongside other records."
+      },
+      {
+        "id": "R-011",
+        "title": "Parcel Fingerprint Comparison",
+        "type": "forensic",
+        "access": "discoverable",
+        "indexTerms": [
+          "parcel print",
+          "fingerprints",
+          "parcel"
+        ],
+        "date": "2018-05-21",
+        "source": "Regional Forensic Laboratory",
+        "personIds": [
+          "miles",
+          "mara"
+        ],
+        "locationIds": [],
+        "tags": [
+          "fingerprint",
+          "misleading"
+        ],
+        "references": [],
+        "body": "A latent print from a parcel found in Mara’s vehicle is consistent with Miles Cortez. Packaging records and Miles’s own statement indicate he handled the parcel before the crime. The print provides no supported time of deposition and does not alone establish guilt."
+      },
+      {
+        "id": "R-012",
+        "title": "Delivery Van Trip Extract",
+        "type": "digital",
+        "access": "discoverable",
+        "indexTerms": [
+          "van gps",
+          "fleet movement",
+          "vehicle log"
+        ],
+        "date": "2018-05-16",
+        "source": "Fleet Telematics Vendor",
+        "personIds": [
+          "owen"
+        ],
+        "locationIds": [
+          "bay",
+          "culvert"
+        ],
+        "tags": [
+          "route",
+          "travel",
+          "timeline"
+        ],
+        "references": [
+          "R-013"
+        ],
+        "body": "Fleet van WV-4 registered near Westline at 22:20, moved away around 22:39, and was positioned near Quarry Road about 22:51. The GPS does not identify the driver. Combined with access and camera records, the trip is a significant unresolved discrepancy."
+      },
+      {
+        "id": "R-013",
+        "title": "Inventory Adjustment & Tool Audit",
+        "type": "report",
+        "access": "discoverable",
+        "indexTerms": [
+          "inventory ledger",
+          "tool audit",
+          "stock adjustment"
+        ],
+        "date": "2018-05-18",
+        "source": "Westline Internal Audit",
+        "personIds": [
+          "mara",
+          "owen"
+        ],
+        "locationIds": [
+          "bay"
+        ],
+        "tags": [
+          "motive",
+          "tool",
+          "inventory"
+        ],
+        "references": [],
+        "body": "A series of large unauthorized stock write-offs was approved under supervisor credentials assigned to Owen. Mara had prepared an exception memo challenging those entries. A heavy service-bar tool was listed as missing during the bay count; the record establishes possible means and motive but contains no individualizing weapon identification."
+      }
+    ],
+    "crossChecks": [
+      {
+        "id": "K-001",
+        "kind": "conflict",
+        "label": "Departure account versus access record",
+        "recordIds": [
+          "R-006",
+          "R-009"
+        ],
+        "prompt": "The reported departure time does not align with badge activity. What can the badge entry establish, and what can it not establish about the individual carrying it?"
+      },
+      {
+        "id": "K-002",
+        "kind": "limitation",
+        "label": "Eyewitness description versus camera still",
+        "recordIds": [
+          "R-004",
+          "R-008"
+        ],
+        "prompt": "Compare the interview uncertainties with what is actually visible in the camera still. Can either record reliably identify the individual?"
+      },
+      {
+        "id": "K-003",
+        "kind": "corroboration",
+        "label": "Parcel handling and print evidence",
+        "recordIds": [
+          "R-005",
+          "R-011"
+        ],
+        "prompt": "Compare the admitted earlier handling with the undated latent print. Does the print establish when the parcel was touched?"
+      },
+      {
+        "id": "K-004",
+        "kind": "corroboration",
+        "label": "Recovery site versus forensic association",
+        "recordIds": [
+          "R-003",
+          "R-010"
+        ],
+        "prompt": "Consider what the absence of a struggle at the recovery site and the class-characteristic fibers each can—and cannot—establish about the original scene."
+      }
+    ],
+    "timeline": [
+      {
+        "id": "T-001",
+        "at": "2018-05-12T21:50",
+        "label": "Owen says he departed the warehouse",
+        "sourceId": "R-006",
+        "kind": "statement"
+      },
+      {
+        "id": "T-002",
+        "at": "2018-05-12T22:14",
+        "label": "Supervisor badge used at service entrance",
+        "sourceId": "R-009",
+        "kind": "system"
+      },
+      {
+        "id": "T-003",
+        "at": "2018-05-12T22:17",
+        "label": "Warehouse camera shows van and figure",
+        "sourceId": "R-008",
+        "kind": "recording"
+      },
+      {
+        "id": "T-004",
+        "at": "2018-05-12T22:39",
+        "label": "Fleet van leaves the warehouse area",
+        "sourceId": "R-012",
+        "kind": "system"
+      },
+      {
+        "id": "T-005",
+        "at": "2018-05-12T22:51",
+        "label": "Fleet van appears near Quarry Road",
+        "sourceId": "R-012",
+        "kind": "system"
+      }
+    ],
+    "questions": [
+      {
+        "id": "who",
+        "label": "Who was responsible?",
+        "options": [
+          {
+            "id": "owen",
+            "label": "Owen Vale"
+          },
+          {
+            "id": "miles",
+            "label": "Miles Cortez"
+          },
+          {
+            "id": "leah",
+            "label": "Leah Chen"
+          }
+        ]
+      },
+      {
+        "id": "how",
+        "label": "How was the fatal injury inflicted?",
+        "options": [
+          {
+            "id": "impact",
+            "label": "Blunt-force impact to the head"
+          },
+          {
+            "id": "knife",
+            "label": "Stabbing with a knife"
+          },
+          {
+            "id": "fall",
+            "label": "Accidental fall"
+          }
+        ]
+      },
+      {
+        "id": "where",
+        "label": "Where did the fatal assault occur?",
+        "options": [
+          {
+            "id": "bay",
+            "label": "Westline service bay"
+          },
+          {
+            "id": "culvert",
+            "label": "Quarry Road culvert"
+          },
+          {
+            "id": "market",
+            "label": "Hillcrest Restaurant"
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "label": "What best explains the motive?",
+        "options": [
+          {
+            "id": "stock",
+            "label": "Concealing inventory fraud"
+          },
+          {
+            "id": "argument",
+            "label": "Personal relationship dispute"
+          },
+          {
+            "id": "robbery",
+            "label": "Opportunistic robbery"
+          }
+        ]
+      }
+    ]
+  },
+  "truth": {
+    "answers": {
+      "who": "owen",
+      "how": "impact",
+      "where": "bay",
+      "why": "stock"
+    },
+    "minEvidence": 5,
+    "proofRules": [
+      {
+        "questionId": "who",
+        "paths": [
+          {
+            "allOf": [
+              "R-009",
+              "R-012"
+            ]
+          },
+          {
+            "allOf": [
+              "R-008",
+              "R-009"
+            ]
+          }
+        ]
+      },
+      {
+        "questionId": "how",
+        "paths": [
+          {
+            "allOf": [
+              "R-002"
+            ]
+          }
+        ]
+      },
+      {
+        "questionId": "where",
+        "paths": [
+          {
+            "allOf": [
+              "R-003",
+              "R-010"
+            ]
+          },
+          {
+            "allOf": [
+              "R-010",
+              "R-012"
+            ]
+          }
+        ]
+      },
+      {
+        "questionId": "why",
+        "paths": [
+          {
+            "allOf": [
+              "R-013"
+            ]
+          }
+        ]
+      }
+    ],
+    "reconstruction": "Case reconstructed: Records support the finding that Owen Vale most likely attacked Mara in the service bay after she challenged fraudulent inventory adjustments. The fatal injury was blunt-force trauma; a warehouse van subsequently traveled toward the Quarry Road recovery site. The original witness description and Miles’s parcel fingerprint were insufficient to establish an alternative perpetrator. The missing service-bar tool is a possible means, not an identified weapon. The badge and van records do not independently identify the person using them; the conclusion rests on the combined documentary evidence."
+  },
+  "media": {},
+  "achievement": {
+    "id": "case_complete_qr-001",
+    "label": "Quarry Road — Closed",
+    "description": "Complete the Quarry Road reconstruction with supporting evidence.",
+    "rewards": [
+      {
+        "id": "border_quarry_road",
+        "type": "border",
+        "label": "Quarry Road Field Frame"
+      }
+    ]
+  }
+}
